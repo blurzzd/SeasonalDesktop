@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12.0</LangVersion>
+    <AssemblyName>Solstice</AssemblyName>
+    <RootNamespace>Solstice.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>Assets\solstice.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>Solstice (SeasonalDesktop)</Product>
+    <Company>Solstice Studio</Company>
+    <Copyright>Copyright (c) 2026 blurzzd / Solstice Studio. MIT License.</Copyright>
+    <Description>Interactive Seasonal Desktop Experience for Windows 11</Description>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\solstice.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp.Views.WPF" Version="2.88.9" />
+    <PackageReference Include="WPF-UI" Version="3.0.5" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Solstice.Core\Solstice.Core.csproj" />
+    <ProjectReference Include="..\Solstice.Platform\Solstice.Platform.csproj" />
+    <ProjectReference Include="..\Solstice.Engine\Solstice.Engine.csproj" />
+  </ItemGroup>
+</Project>

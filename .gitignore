@@ -1,0 +1,34 @@
+# .NET / Visual Studio / Rider
+bin/
+obj/
+out/
+dist/
+publish/
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pdb
+*.cache
+TestResults/
+*.trx
+*.coverage
+
+# Logs & local user data
+*.log
+logs/
+tmp/
+temp/
+
+# OS & Secrets
+.DS_Store
+Thumbs.db
+desktop.ini
+*.env
+.env.*
+*.pfx
+*.snk
+*.key
+secrets.json
